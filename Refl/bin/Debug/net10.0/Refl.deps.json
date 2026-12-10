@@ -1,0 +1,52 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Refl/1.0.0": {
+        "dependencies": {
+          "CarLibrary": "1.0.0",
+          "CarLibrary.Reference": "1.0.0.0"
+        },
+        "runtime": {
+          "Refl.dll": {}
+        }
+      },
+      "CarLibrary/1.0.0": {
+        "runtime": {
+          "CarLibrary.dll": {
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "CarLibrary.Reference/1.0.0.0": {
+        "runtime": {
+          "CarLibrary.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Refl/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CarLibrary/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CarLibrary.Reference/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

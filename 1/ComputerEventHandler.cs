@@ -1,0 +1,1 @@
+public delegate void ComputerEventHandler(Computer sender, string info);
